@@ -51,16 +51,6 @@ append-only, because a time record you can quietly edit is not a record.
 
 ---
 
-## In the open
-
-| | |
-|---|---|
-| [**loc**](https://github.com/calcatapp/loc) | An interactive globe for picking where you are — language and timezone follow. One HTML file, `d3-geo`, no build step. [Try it](https://calcatapp.github.io/loc/) |
-
-The product itself is closed while it is being built.
-
----
-
 <div align="center">
 <sub>Made in Barcelona · <a href="https://calcat.app">calcat.app</a></sub>
 </div>
